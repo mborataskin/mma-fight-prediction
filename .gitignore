@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.idea/
+
+# Private project data and full implementation files
+01_source_pipeline/02_raw_data/
+01_source_pipeline/04_model_ready_data/
+**/fighter_id_map.json
+**/fight_id_map.json
+**/*private*
+**/*backup*
+**/*.twbx
+
+# Detailed prediction-level exports kept out of the public repository
+02_modelling/outputs/csv/dashboard_predictions.csv
+02_modelling/outputs/csv/test_predictions.csv
+02_modelling/outputs/csv/top_confidence_predictions.csv
+02_modelling/outputs/csv/feature_importance.csv

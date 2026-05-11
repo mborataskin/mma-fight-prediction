@@ -1,0 +1,19 @@
+file,column_name,description
+model_summary.csv,metric,Name of the model metric or dataset summary value.
+model_summary.csv,value_numeric,Numeric metric value for Tableau KPI cards and charts.
+model_summary.csv,value_text,Text value for date fields such as train/test start and end dates.
+confidence_report.csv,confidence_bin,Prediction confidence interval based on predicted winner probability.
+confidence_report.csv,fights,Number of chronological test fights in the confidence bin.
+confidence_report.csv,accuracy,Prediction accuracy within each confidence bin.
+confidence_report.csv,avg_confidence,Average predicted winner probability within the confidence bin.
+confusion_matrix.csv,actual_result,Actual fight result label used as the row name in the confusion matrix.
+confusion_matrix.csv,Predicted B won,Count of fights predicted as Fighter B wins.
+confusion_matrix.csv,Predicted A won,Count of fights predicted as Fighter A wins.
+feature_group_summary.csv,feature_group,Human-readable feature category.
+feature_group_summary.csv,total_importance,Total XGBoost importance for the feature group.
+feature_group_summary.csv,avg_importance,Average XGBoost importance within the feature group.
+feature_group_summary.csv,feature_count,Number of model features assigned to the feature group.
+timeline_summary.csv,period,Training or test period used in chronological validation.
+timeline_summary.csv,start_date,Start date of the chronological period.
+timeline_summary.csv,end_date,End date of the chronological period.
+timeline_summary.csv,fights,Number of fights in the chronological period.
